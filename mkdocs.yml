@@ -1,0 +1,8 @@
+site_name: Kondicionierių ir šilumos siurblių valdymas
+site_description: Kaip valdyti Daikin ir Midea kondicionierius bei oras–vanduo šilumos siurblius telefonu (Wi-Fi), ką nustatyti ir kuriuos modelius rinktis
+site_url: https://saldymas-valdymas.readthedocs.io/
+theme:
+  name: readthedocs
+  locale: en
+nav:
+  - Valdymas telefonu: index.md
